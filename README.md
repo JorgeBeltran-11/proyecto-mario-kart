@@ -128,6 +128,8 @@ npm ci
 npm run grabar     # crea demo/video-turbo-rally.webm
 ```
 
+La grabación sale sin sonido. La narración y la música, que es original, las genera `demo/video/narracion.py`; los pasos para unirlas al video están al inicio de ese archivo.
+
 ## Windows y cargo
 
 En Windows, `cargo` necesita Visual Studio con "Desarrollo para el escritorio con C++" **y el SDK de Windows**. Sin ellos, usa Docker:
