@@ -1,0 +1,53 @@
+== App Store Compliance Guard ==
+Project. proyecto-23-diciembre/mobile
+Rule pack. v2.6.1. Its 122 dated sources were verified between 2026-07-13 and 2026-12-24 (newest 0 days ago). The checks run against this dated snapshot, not the live guideline pages.
+Rule pack. 1 of 122 dated sources were last verified more than 60 days ago, so their rules may have changed since. Each one carries its date as verified_on in data/regulatory-deadlines.json.
+Platforms. iOS=1 Android=1 Web=1
+Frameworks. Flutter=1 ReactNative/Expo=0 Ionic/Capacitor/Cordova=0 Unity=0 MAUI=0 Tauri=0 KotlinMultiplatform=0
+
+  [MEDIUM]   APPLE-2.3-AGE-RATING-2026  Verify the 2026 age rating questionnaire
+      fix. Answer the updated age rating questions (13 plus, 16 plus, 18 plus) in App Store Connect.
+  [MEDIUM]   GOOGLE-12-TESTER-RULE  Verify the closed testing requirement
+      fix. A new personal account needs 12 testers over 14 consecutive days before production.
+
+Manual checks for this project. Not attested. The scan proves code, config and manifests only. It cannot prove a working demo account, a live backend, review notes, screenshots of this build, account deletion on a real device, privacy labels that match runtime, or an in-app purchase the reviewer can reach. Copy templates/app-review-readiness.json to the app folder and record each one.
+
+== Regulatory Compliance Deadline Status ==
+[HIGH] in 7 days. Indonesia. Government Regulation No. 17 of 2025 (PP TUNAS) and Minister of Communication and Digital Regulation No. 9 of 2026 (mandatory 2026-12-31)
+[HIGH] in 7 days. South Korea. Google Play service fees and expanded billing choice, South Korea rollout (Play Console Help answer 16954621), following the Korea Media and Communications Commission corrective order of 28 October 2026 under the Telecommunications Business Act (mandatory 2026-12-31)
+[CRITICAL] in 8 days. Alabama (USA State). Alabama HB 161 (Ala. Acts No. 2026-59, App Store Accountability Act) (mandatory 2027-01-01)
+[HIGH] in 8 days. United Kingdom (UK). Digital Markets, Competition and Consumers Act 2024, Part 4 Chapter 2 subscription contracts regime (mandatory 2027-01-01)
+[CRITICAL] in 8 days. California (USA State). AB 1043, Digital Age Assurance Act, Civil Code Title 1.81.9, as amended by AB 1856 (Ch. 184, Stats. 2026) (mandatory 2027-01-01)
+[HIGH] in 8 days. California (USA State). SB 976, Protecting Our Kids from Social Media Addiction Act, Health and Safety Code sections 27001 to 27006 (mandatory 2027-01-01)
+[HIGH] in 8 days. California (USA State). AB 56, Health and Safety Code Chapter 25 from section 28000 (mandatory 2027-01-01)
+[HIGH] in 8 days. California (USA State). CPPA regulations, 11 CCR section 7200(b), 7155(b), 7157(a)(1), 7121(a) (mandatory 2027-01-01)
+[HIGH] in 8 days. Vermont (USA State). Age-Appropriate Design Code Act, Act 63 (mandatory 2027-01-01)
+[HIGH] in 8 days. Washington (USA State). HB 2225, Chapter 168, Laws of 2026, regulating artificial intelligence companion chatbots (mandatory 2027-01-01)
+[HIGH] in 8 days. Colorado (USA State). HB26-1263, Chapter 208, Session Laws of 2026, requirements for an operator of a conversational artificial intelligence service (Chatbot Safety Act) (mandatory 2027-01-01)
+[MEDIUM] in 8 days. Oklahoma (USA State). SB 546, Oklahoma Consumer Data Privacy Act (mandatory 2027-01-01)
+[HIGH] in 8 days. Apple App Store (Global). App Store Connect release notes, 12 November 2026 (mandatory 2027-01-01)
+[MEDIUM] in 8 days. Apple App Store (United States, California). Apple tax and price update, 17 November 2026 (Apple Developer news 4o5ie73a) (mandatory 2027-01-01)
+[CRITICAL] in 8 days. Android (Global). Android developer verification, global rollout (Android Developers Blog, 19 November 2026) (mandatory 2027-01-01)
+[MEDIUM] in 19 days. European Union (EU). Data Act, Regulation (EU) 2023/2854, Article 29(1) (mandatory 2027-01-12)
+[HIGH] in 19 days. Apple App Store (Global). Apple age rating content descriptors, Shared Location and Dating and Relationships (Apple Developer news yxkh08us) (mandatory 2027-01-12)
+[CRITICAL] in 32 days. New York (USA State). Stop Addictive Feeds Exploitation (SAFE) for Kids Act, AG final rules published 29 July 2026 (mandatory 2027-01-25)
+[HIGH] in 34 days. Google Play (Global). Contacts Permissions and Location Permissions policy changes for apps targeting Android 17, API level 37, and the Foreground Service policy change with no API level limit (Play Console Help answers 16909972 and 16965181) (mandatory 2027-01-27)
+[MEDIUM] in 34 days. Google Play (Global). Subscriptions policy, subscriptions with ongoing eligibility-based discounts (announced 29 October 2026) (mandatory 2027-01-27)
+[HIGH] in 34 days. Google Play (Global). Use of SMS or Call Log permission groups. account verification via phone call (Play Console Help answer 10208820, reminder in the 29 October 2026 policy announcement, answer 18100766) (mandatory 2027-01-27)
+[HIGH] in 38 days. Apple App Store (China mainland). App Store Connect China mainland compliance declarations (AI-Generated or Synthetic Content, and Security Assessment) (mandatory 2027-01-31)
+[HIGH] in 39 days. Apple App Store (Global). Original Developer ID Certification Authority (Sub-CA) expiry (Apple Developer news w4atic4c) (mandatory 2027-02-01)
+[CRITICAL] in 39 days. Google Play (Global). Play Console trader status declaration under EEA and UK law (Play Console Help answer 17594752) (mandatory 2027-02-01)
+[HIGH] in 53 days. Google Play (Global). Play Console technical quality requirements. memory, bitmap, and DEX optimization thresholds (Play Console Help answer 18852573, formerly 17492799) (mandatory 2027-02-15)
+[MEDIUM] in 58 days. South Korea. Personal Information Protection Act Article 35-2(1), Enforcement Decree Article 42-2(1)(1) as amended by Presidential Decree No. 36121 (19 February 2026) (mandatory 2027-02-20)
+[HIGH] in 67 days. Google Play (Global). Play Console online marketplace model and trader information display for the EEA and the UK (Play Console Help answer 17594752) (mandatory 2027-03-01)
+[MEDIUM] in 75 days. South Korea. Personal Information Protection Act, Act No. 21910 (8 September 2026) (mandatory 2027-03-09)
+[HIGH] in 84 days. Brazil. ANPD Digital ECA roadmap, Etapa II and III (mandatory 2027-03-18)
+65 passed deadline(s) already carried by the playbook, not listed.
+
+Note. Single-quoted and template strings in JS and TS files were not checked for localhost or staging hosts, because node or @babel/parser was not found. Set BABEL_PARSER_DIR or run npm i -g @babel/parser to check them.
+Summary. critical=0 high=0 medium=2
+Coverage. complete ios=1 android=1 web=1
+Scan time. 22s
+Reference. docs/ in the app-store-compliance repo, and data/rejection-patterns.json
+
+CLEAR. 0 critical risks in the code scan. Read any [HIGH] and [MEDIUM] lines above, then walk docs/PRE-SUBMISSION-CHECKLIST.md for the account and listing checks a scan cannot see.

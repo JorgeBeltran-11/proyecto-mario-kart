@@ -1,0 +1,17 @@
+{
+  "name": "turbo-rally-game3d",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "test": "node --test test/race.test.mjs",
+    "test:browser": "node test/browser.mjs",
+    "build": "esbuild src/main.js --bundle --minify --format=iife --target=chrome90 --loader:.glb=binary --legal-comments=eof --outfile=../assets/game/game.js"
+  },
+  "dependencies": {
+    "three": "^0.188.0"
+  },
+  "devDependencies": {
+    "esbuild": "^0.28.2",
+    "playwright-core": "^1.66.1"
+  }
+}

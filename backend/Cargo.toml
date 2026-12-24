@@ -1,0 +1,27 @@
+[package]
+name = "turbo_rally_backend"
+version = "0.1.0"
+edition = "2024"
+description = "Backend en 3 capas (presentation / business / persistence) para tiempos de vuelta de Turbo Rally (carreras de trineos)"
+
+[dependencies]
+# --- Presentación (HTTP) ---
+axum = "0.8"
+tower-http = { version = "0.6", features = ["cors", "trace"] }
+# --- Persistencia (PostgreSQL) ---
+sqlx = { version = "0.8", features = ["runtime-tokio", "postgres", "uuid", "chrono", "macros", "migrate"] }
+# --- Compartidas por las 3 capas (tipos de dominio, sin dependencias de infraestructura) ---
+uuid = { version = "1", features = ["v4", "serde"] }
+chrono = { version = "0.4", features = ["serde"] }
+thiserror = "2"
+# --- Serialización: solo la usa la capa de presentación (DTOs) ---
+serde = { version = "1", features = ["derive"] }
+serde_json = "1"
+# --- Runtime y logs ---
+tokio = { version = "1", features = ["macros", "rt-multi-thread", "net", "time", "signal"] }
+tracing = "0.1"
+tracing-subscriber = { version = "0.3", features = ["env-filter"] }
+
+[dev-dependencies]
+tower = { version = "0.5", features = ["util"] }
+http-body-util = "0.1"

@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="es"><head><meta charset="utf-8"><title>Turbo Rally: demostración</title>
+<style>
+  :root { --noche:#0b1626; --hielo:#dcebf5; --rojo:#d81b2b; --oro:#ffc02e; --verde:#5fd38a; }
+  * { box-sizing:border-box; }
+  body { margin:0; width:1600px; height:900px; overflow:hidden; background:var(--noche); color:var(--hielo); font:22px/1.45 "Segoe UI",sans-serif; }
+  #tel { position:absolute; left:40px; top:24px; width:420px; height:852px; border:8px solid #263a55; border-radius:34px; overflow:hidden; background:#000; }
+  #tel iframe { width:404px; height:836px; border:0; display:block; }
+  #lado { position:absolute; left:510px; top:36px; right:44px; bottom:36px; display:flex; flex-direction:column; }
+  #red { align-self:flex-start; font-size:19px; font-weight:600; padding:5px 14px; border-radius:6px; background:#1d5b39; color:#fff; }
+  #red.avion { background:var(--oro); color:#1a1200; }
+  h1 { font-size:42px; line-height:1.15; margin:16px 0 8px; color:#fff; }
+  #texto { margin:0; min-height:98px; max-width:1000px; font-size:24px; }
+  #term { flex:1; min-height:0; margin-top:16px; background:#050b14; border:1px solid #263a55; border-radius:10px; padding:16px 20px; overflow:hidden; display:flex; flex-direction:column; justify-content:flex-start; font:18px/1.45 Consolas,monospace; }
+  #term div { white-space:pre-wrap; overflow-wrap:anywhere; flex-shrink:0; }
+  #term .cmd { color:var(--oro); } #term .ok { color:var(--verde); } #term .mal { color:#ff7a80; } #term .nota { color:#8fa6bd; }
+  #term.oculto { visibility:hidden; }
+  #raton { position:absolute; width:26px; height:26px; margin:-13px 0 0 -13px; border-radius:50%; border:3px solid #fff; background:rgba(216,27,43,.75); pointer-events:none; z-index:9; left:900px; top:950px; }
+  #raton.abajo { transform:scale(.72); background:var(--oro); }
+  #portada { position:absolute; inset:0; z-index:20; background:var(--noche); padding:150px 130px; transition:opacity .5s; }
+  #portada h1 { font-size:78px; margin:0 0 14px; } #portada p { font-size:32px; margin:0 0 14px; max-width:1200px; } #portada .pie { color:#8fa6bd; font-size:25px; margin-top:44px; }
+  #portada.fuera { opacity:0; pointer-events:none; }
+</style></head>
+<body>
+  <div id="tel"><iframe id="app" src="/" title="App"></iframe></div>
+  <div id="lado"><div id="red">Con conexión</div><h1 id="titulo"></h1><p id="texto"></p><div id="term" class="oculto"></div></div>
+  <div id="raton"></div>
+  <div id="portada"><h1></h1><div class="cuerpo"></div></div>
+<script>
+  const $ = (id) => document.getElementById(id);
+  window.E = {
+    paso(t, x) { $('titulo').textContent = t; $('texto').textContent = x; },
+    red(on) { $('red').textContent = on ? 'Con conexión' : 'Modo avión: sin conexión'; $('red').className = on ? '' : 'avion'; },
+    limpiar() { $('term').replaceChildren(); $('term').className = 'oculto'; },
+    linea(t, c = '') { const d = document.createElement('div'); d.textContent = t || ' '; d.className = c; const m = $('term'); m.className = ''; m.append(d); while (m.scrollHeight > m.clientHeight && m.children.length > 1) m.firstChild.remove(); },
+    raton(x, y, abajo) { const r = $('raton'); r.style.left = x + 'px'; r.style.top = y + 'px'; r.className = abajo ? 'abajo' : ''; },
+    portada(t, ps) { const p = $('portada'); p.className = t ? '' : 'fuera'; if (!t) return; p.querySelector('h1').textContent = t; p.querySelector('.cuerpo').replaceChildren(...ps.map((s, i) => { const e = document.createElement('p'); e.textContent = s; if (i === ps.length - 1) e.className = 'pie'; return e; })); },
+  };
+</script></body></html>

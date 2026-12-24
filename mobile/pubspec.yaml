@@ -1,0 +1,31 @@
+name: turbo_rally
+description: App móvil offline-first de Turbo Rally (tiempos de vuelta + clasificación).
+publish_to: "none"
+version: 0.1.0+1
+
+environment:
+  sdk: ">=3.8.0 <4.0.0"
+
+dependencies:
+  flutter:
+    sdk: flutter
+  sqflite: ^2.4.0        # SQLite local (fuente de verdad offline)
+  path: ^1.9.0
+  uuid: ^4.5.0           # El id de cada vuelta se genera en el móvil
+  http: ^1.2.0
+  webview_flutter: ^4.10.0  # Aloja el motor 3D (three.js) incluido en assets/game/
+  # Solo para la versión web (flutter run -d chrome):
+  sqflite_common_ffi_web: ^1.2.2  # el mismo SQLite, en WebAssembly
+  pointer_interceptor: ^0.10.1    # botones de Flutter encima del iframe del juego
+  web: ^1.1.1
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^6.0.0
+  sqflite_common_ffi: ^2.3.4   # SQLite real en las pruebas, sin emulador
+
+flutter:
+  uses-material-design: true
+  assets:
+    - assets/game/

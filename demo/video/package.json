@@ -1,0 +1,7 @@
+{
+  "name": "turbo-rally-video",
+  "private": true,
+  "type": "module",
+  "scripts": { "grabar": "node grabar.mjs" },
+  "dependencies": { "playwright-core": "^1.66.1" }
+}

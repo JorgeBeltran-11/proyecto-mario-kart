@@ -1,0 +1,12 @@
+# Compilados: se regeneran
+backend/target/
+node_modules/
+mobile/build/
+*.apk
+# Grabación: tomas temporales y el validador clonado
+demo/video/tmp/
+demo/video/app-store-compliance/
+demo/*.webm
+# Blender
+*.blend1
+/Untitled.blend
